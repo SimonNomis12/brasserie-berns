@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif; /* Elegant serif font */
+    font-weight: 700; /* Bold weight for all headings */
+  }
+  
+  body, p, span, div {
+    font-family: 'Inter', sans-serif; /* Breul Grotesk fallback */
+  }
+}
